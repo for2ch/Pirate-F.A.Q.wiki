@@ -9,7 +9,7 @@
 ## 3DS
 
 * Физические картриджи для запуска
-  * [Gateway]()
+  * [Gateway](https://github.com/for2ch/Pirate-F.A.Q/wiki/Gateway)
   * [Sky3DS+]()
 * Программные методы взлома
   * CFW
