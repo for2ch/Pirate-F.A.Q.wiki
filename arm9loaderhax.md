@@ -17,7 +17,7 @@
 
 #### С чем работает
 
-* [AuReiNAND]()
+* [AuReiNAND](https://github.com/for2ch/Pirate-F.A.Q/wiki/AuReiNAND)
 * [CacesFW]()
 * Планируется поддержка [RxTools]()
 
