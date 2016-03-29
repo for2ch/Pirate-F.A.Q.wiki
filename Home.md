@@ -18,7 +18,7 @@
     * [AuReiNAND](https://github.com/for2ch/Pirate-F.A.Q/wiki/AuReiNAND)
     * [CakesFW]()
     * [NTR]()
-  * Хаки для запуска
+  * Хаки для запуска CFW
     * [browserhax]()
     * [menuhax]()
     * [a9lh](https://github.com/for2ch/Pirate-F.A.Q/wiki/arm9loaderhax)
