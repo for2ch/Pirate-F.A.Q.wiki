@@ -15,13 +15,13 @@
   * CFW
     * [ReiNAND]()
     * [RxTools]()
-    * [AuReiNAND]()
+    * [AuReiNAND](https://github.com/for2ch/Pirate-F.A.Q/wiki/AuReiNAND)
     * [CakesFW]()
     * [NTR]()
   * Хаки для запуска
     * [browserhax]()
     * [menuhax]()
-    * [a9lh]()
+    * [a9lh](https://github.com/for2ch/Pirate-F.A.Q/wiki/arm9loaderhax)
     * [ninjhax]()
 * Способ запуска игр для предыдущих поколений консоли
   * [DS]()
