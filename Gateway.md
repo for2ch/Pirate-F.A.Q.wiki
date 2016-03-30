@@ -18,7 +18,8 @@
 
 ### Как настроить
 
-[Мануал](http://www.gateway-3ds.com/downloads) на официальном. сайте
+[Мануал](http://www.gateway-3ds.com/downloads) на официальном сайте
+
 [Мануал](http://www.maxconsole.com/maxcon_forums/threads/286487-3DS-N3DS-Gateway-Ultra-Guide) на “официальном” форуме
 
 ### Где купить
