@@ -26,7 +26,7 @@
     * [RxTools](https://github.com/for2ch/Pirate-F.A.Q/wiki/RX-Tools)
     * [NTR]()
   * Хаки для запуска CFW
-    * [browserhax]()
+    * [browserhax](https://github.com/for2ch/Pirate-F.A.Q/wiki/BrowserHAX)
     * [menuhax]()
     * [a9lh](https://github.com/for2ch/Pirate-F.A.Q/wiki/arm9loaderhax)
     * [ninjhax]()
