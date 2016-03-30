@@ -21,9 +21,9 @@
 * Программные методы взлома
   * CFW
     * [ReiNAND](https://github.com/for2ch/Pirate-F.A.Q/wiki/ReiNAND)
-    * [RxTools]()
+    * [RxTools](https://github.com/for2ch/Pirate-F.A.Q/wiki/RX-Tools)
     * [AuReiNAND](https://github.com/for2ch/Pirate-F.A.Q/wiki/AuReiNAND)
-    * [CakesFW]()
+    * [CakesFW](https://github.com/for2ch/Pirate-F.A.Q/wiki/CakesFW)
     * [NTR]()
   * Хаки для запуска CFW
     * [browserhax]()
