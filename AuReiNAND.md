@@ -7,6 +7,7 @@
 * Одна из двух, поддерживающих a9lh
 * Активно разрабатывается
 * Добавляются плюшки вроде регионфри и поддержки GBA
+* Одновременная работа с SysNAND и двумя EmuNAND/RedNAND
 
 #### Где взять
 [github](https://github.com/AuroraWright/AuReiNand)
