@@ -20,7 +20,7 @@
   * [Sky3DS+](https://github.com/for2ch/Pirate-F.A.Q/wiki/Sky3DS-)
 * Программные методы взлома
   * CFW
-    * [ReiNAND]()
+    * [ReiNAND](https://github.com/for2ch/Pirate-F.A.Q/wiki/ReiNAND)
     * [RxTools]()
     * [AuReiNAND](https://github.com/for2ch/Pirate-F.A.Q/wiki/AuReiNAND)
     * [CakesFW]()
