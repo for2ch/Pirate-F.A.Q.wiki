@@ -1,4 +1,4 @@
-Сильно модифицированная версия [ReiNAND](), поддерживающая [a9lh]().
+Сильно модифицированная версия [ReiNAND](https://github.com/for2ch/Pirate-F.A.Q/wiki/ReiNAND), поддерживающая [a9lh](https://github.com/for2ch/Pirate-F.A.Q/wiki/arm9loaderhax).
 
 #### Фичи
 
