@@ -33,4 +33,4 @@
   * [DS]()
   * [DSi]()
   * [GBA]()
-* [Homebrew]()
+* [Homebrew](https://github.com/for2ch/Pirate-F.A.Q/wiki/Homebrew)
