@@ -4,7 +4,7 @@
 
 ### Как поставить
 
-Сначала нужен доступ от другого хака, например [ninjhax] или [browserhax]. 
+Сначала нужен доступ от другого хака, например [ninjhax](https://github.com/for2ch/Pirate-F.A.Q/wiki/Ninjhax) или [browserhax](https://github.com/for2ch/Pirate-F.A.Q/wiki/BrowserHAX). 
 
 Заходим в настройки тем на приставке, ждём пока они инициализируются и выходим.
 
