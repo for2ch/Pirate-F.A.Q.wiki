@@ -24,10 +24,9 @@
     * [AuReiNAND](https://github.com/for2ch/Pirate-F.A.Q/wiki/AuReiNAND)
     * [CakesFW](https://github.com/for2ch/Pirate-F.A.Q/wiki/CakesFW)
     * [RxTools](https://github.com/for2ch/Pirate-F.A.Q/wiki/RX-Tools)
-    * [NTR]()
   * Хаки для запуска CFW
     * [browserhax](https://github.com/for2ch/Pirate-F.A.Q/wiki/BrowserHAX)
-    * [menuhax]()
+    * [menuhax](https://github.com/for2ch/Pirate-F.A.Q/wiki/Menuhax)
     * [a9lh](https://github.com/for2ch/Pirate-F.A.Q/wiki/arm9loaderhax)
     * [ninjhax](https://github.com/for2ch/Pirate-F.A.Q/wiki/Ninjhax)
 * Способ запуска игр для предыдущих поколений консоли
