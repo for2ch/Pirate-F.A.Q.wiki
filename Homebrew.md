@@ -7,9 +7,11 @@
 ## 3DS
 
 [3dbrew](http://3dbrew.org/wiki/Homebrew_Applications)
+
 Ссылки на [pastebin](http://pastebin.com/8wKTQKzR)е
 
 ## DS
 
 [gamebrew](http://gamebrew.org/wiki/List_of_DS_homebrew_applications)
+
 [gbatemp](https://gbatemp.net/threads/essentials-homebrew.258689)
