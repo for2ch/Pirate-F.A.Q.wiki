@@ -18,8 +18,8 @@
 #### С чем работает
 
 * [AuReiNAND](https://github.com/for2ch/Pirate-F.A.Q/wiki/AuReiNAND)
-* [CakesFW]()
-* Планируется поддержка [RxTools]()
+* [CakesFW](https://github.com/for2ch/Pirate-F.A.Q/wiki/CakesFW)
+* Планируется поддержка [RxTools](https://github.com/for2ch/Pirate-F.A.Q/wiki/RX-Tools)
 
 #### Установка
 
