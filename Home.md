@@ -34,5 +34,5 @@
 * Способ запуска игр для предыдущих поколений консоли
   * [DS](https://github.com/for2ch/Pirate-F.A.Q/wiki/DS-игры)
   * [DSi](https://github.com/for2ch/Pirate-F.A.Q/wiki/DSi-игры)
-  * [GBA]()
+  * [GBA](https://github.com/for2ch/Pirate-F.A.Q/wiki/GBA-игры)
 * [Homebrew](https://github.com/for2ch/Pirate-F.A.Q/wiki/Homebrew)
