@@ -1,4 +1,4 @@
-К сожалению, плка только DSiWare из ешопа.
+К сожалению, пока только DSiWare из ешопа.
 
 Ставишь CFW, [FBI](https://github.com/Steveice10/FBI/releases) и устанавливаешь как любую другую игру, но в SysNAND.
 
