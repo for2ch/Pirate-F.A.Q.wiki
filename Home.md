@@ -21,7 +21,7 @@
   * [Gateway](https://github.com/for2ch/Pirate-F.A.Q/wiki/Gateway)
   * [Sky3DS+](https://github.com/for2ch/Pirate-F.A.Q/wiki/Sky3DS-)
 * Программные методы взлома
-  * CFW
+  * [CFW](https://github.com/for2ch/Pirate-F.A.Q/wiki/%D0%9F%D0%BE%D0%B4%D0%B3%D0%BE%D1%82%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B8-%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-CFW)
     * [ReiNAND](https://github.com/for2ch/Pirate-F.A.Q/wiki/ReiNAND)
     * [AuReiNAND](https://github.com/for2ch/Pirate-F.A.Q/wiki/AuReiNAND)
     * [CakesFW](https://github.com/for2ch/Pirate-F.A.Q/wiki/CakesFW)
