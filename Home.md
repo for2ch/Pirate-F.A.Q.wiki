@@ -24,7 +24,7 @@
   * [CFW](https://github.com/for2ch/Pirate-F.A.Q/wiki/Подготовка-и-установка-CFW)
     * [ReiNAND](https://github.com/for2ch/Pirate-F.A.Q/wiki/ReiNAND)
     * [AuReiNAND](https://github.com/for2ch/Pirate-F.A.Q/wiki/AuReiNAND)
-    * [Mizuki]()
+    * [Mizuki](https://github.com/for2ch/Pirate-F.A.Q/wiki/Mizuki)
     * [CakesFW](https://github.com/for2ch/Pirate-F.A.Q/wiki/CakesFW)
     * [RxTools](https://github.com/for2ch/Pirate-F.A.Q/wiki/RX-Tools)
   * Хаки для запуска CFW
