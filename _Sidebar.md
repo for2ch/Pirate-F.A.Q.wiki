@@ -12,3 +12,5 @@ ___
 [Сравнение различных картов](https://github.com/for2ch/Pirate-F.A.Q/blob/master/misc/Сравнение различных картов.md)
 ___
 [Играем в старые игры](https://github.com/for2ch/Pirate-F.A.Q/blob/master/misc/Играем в старые игры.md)
+
+[Homebrew](https://github.com/for2ch/Pirate-F.A.Q/wiki/Homebrew)
