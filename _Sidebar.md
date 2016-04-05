@@ -6,4 +6,5 @@
 [Сравнение различных хаков](https://github.com/for2ch/Pirate-F.A.Q/blob/master/misc/Сравнение различных хаков.md)
 [Сравнение различных CFW](https://github.com/for2ch/Pirate-F.A.Q/blob/master/misc/Сравнение различных CFW.md)
 [Сравнение различных картов](https://github.com/for2ch/Pirate-F.A.Q/blob/master/misc/Сравнение различных картов.md)
+
 [Играем в старые игры](https://github.com/for2ch/Pirate-F.A.Q/blob/master/misc/Играем в старые игры.md)
