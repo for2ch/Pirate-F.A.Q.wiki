@@ -1,3 +1,5 @@
+[Ссыкла]() на более подробную версию. Там же полная инструкция по установке a9lh. [пока не совсем переведена]
+
 ### Подготовка (одинакова для всех версий)
 
 1. Качаем приложение, для запуска .3dsx и, соответственно, CFW, homebrew, etc.
@@ -5,7 +7,7 @@
   * [более удобный Homebrew launcher](https://github.com/mashers/3ds_hb_menu/raw/master/launcher.zip)
 2. Качаем программы для работы с эмунандом, сиснандом, a9lh, картами и прочим.
   * [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
-  * [EmuNAND9](https://github.com/d0k3/EmuNAND9)
+  * [EmuNAND9](https://github.com/d0k3/EmuNAND9/releases)
 3. Качаем CFW на выбор
   * [AuReiNAND](https://github.com/AuroraWright/AuReiNand/releases)
   * [CakesFW](https://github.com/mid-kid/CakesForeveryWan/releases)
