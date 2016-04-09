@@ -1,7 +1,7 @@
 ### Подготовка (одинакова для всех версий)
 
 1. Качаем приложение, для запуска .3dsx и, соответственно, CFW, homebrew, etc.
-  * [Starter kig](https://smealum.github.io/ninjhax2/starter.zip)
+  * [Starter kit](https://smealum.github.io/ninjhax2/starter.zip)
   * [более удобный Homebrew launcher](https://github.com/mashers/3ds_hb_menu/raw/master/launcher.zip)
 2. Качаем программы для работы с эмунандом, сиснандом, a9lh, картами и прочим.
   * [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
