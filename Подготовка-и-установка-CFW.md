@@ -44,12 +44,12 @@
   * [Оригинал](https://github.com/d0k3/Universal-Inject-Generator)
   * [Версия с интерфейсом](https://github.com/Shadowtrance/Universal-Inject-Generator-Csharp)
 3. Запускаем `Decrypt9WIP`
-  * Заходим в меню эмунанда
-  * Дампим хелс энд сейфти
+  * Заходим в "EmuNAND Options"
+  * Выбираем "Health & Safety Dump"
   * Копируем дамп в папку `input` утилиты по выбору
   * Туда же копируем интересующий нас .CIA (FBI)
   * Запускаем утилиту `go.bat`
-  * Копируем получившийся фаил на карту
+  * Копируем `FBI_inject_with_banner.app` на карту
   * Инжектим
 
 Готово. Теперь в эмунанде есть работающий FBI и можно пиратить все игры.
