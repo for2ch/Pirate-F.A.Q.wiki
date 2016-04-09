@@ -4,6 +4,7 @@
 
 1. Качаем приложение, для запуска .3dsx и, соответственно, CFW, homebrew, etc.
   * [Starter kit](https://smealum.github.io/ninjhax2/starter.zip) ([Пикча для референса](https://raw.githubusercontent.com/for2ch/Pirate-F.A.Q/master/misc/HBL.jpg))
+1a. Опционально в дополнение к нему качаем
   * [более удобный Homebrew launcher](https://github.com/mashers/3ds_hb_menu/raw/master/launcher.zip) ([Пикча для референса](https://raw.githubusercontent.com/for2ch/Pirate-F.A.Q/master/misc/GL.jpg))
 2. Качаем программы для работы с эмунандом, сиснандом, a9lh, картами и прочим.
   * [Decrypt9WIP](https://github.com/d0k3/Decrypt9WIP/releases)
