@@ -24,7 +24,3 @@
 * [AuReiNAND](https://github.com/for2ch/Pirate-F.A.Q/wiki/AuReiNAND)
 * [CakesFW](https://github.com/for2ch/Pirate-F.A.Q/wiki/CakesFW)
 * Планируется поддержка [RxTools](https://github.com/for2ch/Pirate-F.A.Q/wiki/RX-Tools)
-
-#### Установка
-
-Пока [официальный мануал](https://github.com/Plailect/Guide/wiki) на английском и переведённый от [меня же](https://github.com/for2ch/a9lh_rus/wiki)
