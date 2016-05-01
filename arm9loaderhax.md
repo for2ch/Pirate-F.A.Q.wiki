@@ -21,6 +21,6 @@
 
 #### С чем работает
 
-* [AuReiNAND](https://github.com/for2ch/Pirate-F.A.Q/wiki/AuReiNAND)
+* [Luma3DS](https://github.com/for2ch/Pirate-F.A.Q/wiki/Luma3DS)
 * [CakesFW](https://github.com/for2ch/Pirate-F.A.Q/wiki/CakesFW)
 * Планируется поддержка [RxTools](https://github.com/for2ch/Pirate-F.A.Q/wiki/RX-Tools)
