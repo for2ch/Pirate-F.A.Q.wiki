@@ -23,7 +23,7 @@
 * Программные методы взлома
   * [CFW](https://github.com/for2ch/Pirate-F.A.Q/wiki/Подготовка-и-установка-CFW)
     * [ReiNAND](https://github.com/for2ch/Pirate-F.A.Q/wiki/ReiNAND)
-    * [AuReiNAND](https://github.com/for2ch/Pirate-F.A.Q/wiki/AuReiNAND)
+    * [Luma3DS](https://github.com/for2ch/Pirate-F.A.Q/wiki/Luma3DS)
     * [Mizuki](https://github.com/for2ch/Pirate-F.A.Q/wiki/Mizuki)
     * [CakesFW](https://github.com/for2ch/Pirate-F.A.Q/wiki/CakesFW)
     * [RxTools](https://github.com/for2ch/Pirate-F.A.Q/wiki/RX-Tools)
