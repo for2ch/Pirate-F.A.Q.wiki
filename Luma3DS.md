@@ -6,10 +6,13 @@
 Меню при первой загрузке и возможность подгрузки всяких программ по комбинациям клавиш. Ничего лишнего.
 * Одна из двух, поддерживающих a9lh
 * Активно разрабатывается
-* Добавляются плюшки вроде регионфри и поддержки GBA
+* Добавляются плюшки вроде регионфри и поддержки GBA/DSi
 * Одновременная работа с SysNAND и двумя EmuNAND/RedNAND
+* Можно поставить обои при загрузке
+* Оверклок процессора ньюшки в старых играх
+* Поддержка пейлоадов
 
 #### Где взять
-[github](https://github.com/AuroraWright/AuReiNand)
+[github](https://github.com/AuroraWright/Luma3DS)
 
-[релизы](https://github.com/AuroraWright/AuReiNand/releases)
+[релизы](https://github.com/AuroraWright/Luma3DS/releases)
