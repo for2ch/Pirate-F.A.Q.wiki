@@ -10,6 +10,8 @@ ___
 [Сравнение различных CFW](https://github.com/for2ch/Pirate-F.A.Q/blob/master/misc/Сравнение различных CFW.md)
 
 [Сравнение различных картов](https://github.com/for2ch/Pirate-F.A.Q/blob/master/misc/Сравнение различных картов.md)
+
+[Сравнение Картов и CFW](https://raw.githubusercontent.com/for2ch/Pirate-F.A.Q/master/misc/Cart_vs_CFW.md)
 ___
 [Играем в старые игры](https://github.com/for2ch/Pirate-F.A.Q/blob/master/misc/Играем в старые игры.md)
 
